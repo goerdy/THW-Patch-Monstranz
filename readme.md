@@ -4,6 +4,8 @@ Ein OpenSCAD-Aufsteller für Morale Patches im THW-Zahnkranz – mit Standfuß, 
 
 **Noch im Teststadium und derzeit nicht zum Nachbauen geeignet.** Passungen, Klemmwirkung und Montage müssen erst praktisch erprobt werden.
 
+![Explosionsansicht der THW Patch Monstranz mit offener Rückplatte, zwei Acrylscheiben und Beispielpatch](images/exploded.png)
+
 Zum Namen, leicht gekürzt aus Wikipedia:
 
 > Eine Monstranz (von lateinisch monstrare „zeigen“) ist ein kostbares, [...] Schaugerät (Ostensorium) mit einem Fensterbereich, in dem eine [...] Hostie („das Allerheiligste“) [...] zur Verehrung und Anbetung feierlich gezeigt wird.
@@ -16,4 +18,8 @@ Das Modell liegt vollständig in [patch_display.scad](patch_display.scad). `back
 
 Geplant sind diese [FAAING-Acrylscheiben auf Amazon](https://www.amazon.de/dp/B0D28VV4VZ?th=1), mit **100 mm Durchmesser und 1 mm Stärke**. Je nach Rückplatte wird eine oder werden zwei Scheiben benötigt. Die tatsächlichen Maße vor dem Druck prüfen.
 
+Für beide Rückplatten werden **4 × M3 × 6 mm Zylinderkopfschrauben mit Innensechskant** (DIN 912 / ISO 4762, Kopf bis 6,4 mm) benötigt. Sie werden ohne Muttern direkt in die gedruckten 2,7-mm-Pilotlöcher geschraubt. Vorsichtig über Kreuz anziehen; bei geänderten Modelldicken die Schraubenlänge prüfen.
+
 Die Zahnradkontur stammt aus [THW.svg auf Wikimedia Commons](https://commons.wikimedia.org/wiki/File:THW.svg) (Bundesanstalt Technisches Hilfswerk; dort als gemeinfreies amtliches Werk gekennzeichnet) und ist direkt in die SCAD-Datei eingebettet.
+
+Modell und eigene Dokumentation: © 2026 [goerdy](https://github.com/goerdy), lizenziert unter **[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)** (Namensnennung – Weitergabe unter gleichen Bedingungen). Vollständiger Lizenztext: [LICENSE](LICENSE). Die oben genannten Quellenhinweise gelten weiterhin.

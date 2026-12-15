@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: CC-BY-SA-4.0
+// Copyright (c) 2026 goerdy — https://github.com/goerdy/THW-Patch-Monstranz
+// Lizenz: https://creativecommons.org/licenses/by-sa/4.0/
 /* THW-inspirierter Patch-Aufsteller, Entwurf 6. Alle Maße in mm.
    Druckteile liegen mit der flachen Seite auf Z=0.
    Projekt: THW Patch Monstranz; siehe readme.md. Zahnradkontur aus der THW-Logo-SVG. */
