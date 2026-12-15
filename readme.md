@@ -8,7 +8,7 @@ Ein OpenSCAD-Aufsteller für Morale Patches im THW-Zahnkranz – mit Standfuß, 
 
 Zum Namen, leicht gekürzt aus Wikipedia:
 
-> Eine Monstranz (von lateinisch monstrare „zeigen“) ist ein kostbares, [...] Schaugerät (Ostensorium) mit einem Fensterbereich, in dem eine [...] Hostie („das Allerheiligste“) [...] zur Verehrung und Anbetung feierlich gezeigt wird.
+> Eine Monstranz (von lateinisch monstrare „zeigen“) ist ein kostbares [...] Schaugerät (Ostensorium) mit einem Fensterbereich, in dem eine [...] Hostie („das Allerheiligste“) [...] zur Verehrung und Anbetung feierlich gezeigt wird.
 
 Quelle: [„Monstranz“ – Wikipedia](https://de.wikipedia.org/wiki/Monstranz), gekürzter Auszug; Auslassungen mit `[...]` markiert. Text: Wikipedia-Autorinnen und -Autoren, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de).
 
