@@ -44,7 +44,7 @@ corner_r = 6;
 socket_height = 10; // Hoehe der Zahnaufnahme
 gear_lift = 6; // Zahnkranz hoeher; Verlaengerung bleibt im Sockel
 socket_wall = 4;
-fit_clearance = 0.4; // Gesamtes Steckspiel
+fit_clearance = 0.2; // Gesamtes Steckspiel: 0,1 mm pro Seite
 
 /* [Hidden] */
 $fn = 128;
