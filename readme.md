@@ -1,6 +1,6 @@
 # THW Patch Monstranz
 
-Ein OpenSCAD-Aufsteller für Morale Patches im THW-Zahnkranz – mit Standfuß, vorderer Acrylscheibe und wahlweise offener oder geschlossener Rückplatte.
+Ein OpenSCAD-Aufsteller für Morale Patches – wahlweise im THW-Zahnkranz oder im Stil eines US-Feuerwehr-Badges, mit Standfuß, vorderer Acrylscheibe und offener oder geschlossener Rückplatte.
 
 **Noch im Teststadium und derzeit nicht zum Nachbauen geeignet.** Passungen, Klemmwirkung und Montage müssen erst praktisch erprobt werden.
 
@@ -15,6 +15,10 @@ Quelle: [„Monstranz“ – Wikipedia](https://de.wikipedia.org/wiki/Monstranz)
 Hier wird stattdessen der Lieblingspatch feierlich präsentiert. 😉
 
 Das Modell liegt vollständig in [patch_display.scad](patch_display.scad). `back_closed` schaltet die Rückplatte um; `part = "layout"` zeigt alle Druckteile einschließlich beider Rückplatten.
+
+Mit `frame_style = "thw"` bleibt es beim THW-Zahnrad. `frame_style = "fire"` wählt den roten, vierarmigen US-Feuerwehr-Badge-Rahmen. Die neue Außenkontur ist an die bereitgestellte Bildvorlage angelehnt, symmetrisch gemittelt und geglättet; im Zentrum bleibt das Patchfenster. Bei den Standardmaßen ist dieser Rahmen rund 208 mm breit. Rückplatten, Acrylscheiben und Schrauben sind für beide Versionen gleich. Den Fuß passend zum gewählten Rahmenstil exportieren, da seine Aufnahme der jeweiligen Kontur folgt. `layout` zeigt die Teile des gewählten Stils.
+
+![US-Feuerwehr-Badge-Variante als OpenSCAD-Montageansicht](images/fire-assembly.png)
 
 Geplant sind diese [FAAING-Acrylscheiben auf Amazon](https://www.amazon.de/dp/B0D28VV4VZ?th=1), mit **100 mm Durchmesser und 1 mm Stärke**. Je nach Rückplatte wird eine oder werden zwei Scheiben benötigt. Die tatsächlichen Maße vor dem Druck prüfen. Die Acrylaufnahmen haben jetzt **1,0 mm Durchmesserspiel** (`diameter_clearance`), da 0,5 mm im ersten Probedruck zu stramm saßen. Bei 100-mm-Scheiben beträgt der Aufnahmedurchmesser damit 101 mm.
 
