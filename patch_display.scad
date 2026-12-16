@@ -18,9 +18,9 @@ disc_d = 100;
 disc_t = 1;
 patch_t = 3;
 patch_d = 80; // Nur Darstellung; maximal aperture_d
-diameter_clearance = 0.5; // Gesamtes Durchmesserspiel
+diameter_clearance = 1.0; // Gesamtes Durchmesserspiel: 0,5 mm pro Seite
 patch_compression = 1; // Zusammendruecken des Patches bei geschlossener Rueckplatte
-sleeve_wall = 1.6; // Wand des integrierten Rings
+sleeve_wall = 1.35; // Ring aussen unveraendert trotz groesserer Acrylaufnahme
 sleeve_clearance = 0.4; // Gesamtes Durchmesserspiel Ring / Zahnrad
 aperture_d = 94;
 

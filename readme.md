@@ -16,7 +16,7 @@ Hier wird stattdessen der Lieblingspatch feierlich präsentiert. 😉
 
 Das Modell liegt vollständig in [patch_display.scad](patch_display.scad). `back_closed` schaltet die Rückplatte um; `part = "layout"` zeigt alle Druckteile einschließlich beider Rückplatten.
 
-Geplant sind diese [FAAING-Acrylscheiben auf Amazon](https://www.amazon.de/dp/B0D28VV4VZ?th=1), mit **100 mm Durchmesser und 1 mm Stärke**. Je nach Rückplatte wird eine oder werden zwei Scheiben benötigt. Die tatsächlichen Maße vor dem Druck prüfen.
+Geplant sind diese [FAAING-Acrylscheiben auf Amazon](https://www.amazon.de/dp/B0D28VV4VZ?th=1), mit **100 mm Durchmesser und 1 mm Stärke**. Je nach Rückplatte wird eine oder werden zwei Scheiben benötigt. Die tatsächlichen Maße vor dem Druck prüfen. Die Acrylaufnahmen haben jetzt **1,0 mm Durchmesserspiel** (`diameter_clearance`), da 0,5 mm im ersten Probedruck zu stramm saßen. Bei 100-mm-Scheiben beträgt der Aufnahmedurchmesser damit 101 mm.
 
 Für beide Rückplatten werden **4 × M3 × 6 mm Zylinderkopfschrauben mit Innensechskant** (DIN 912 / ISO 4762, Kopf bis 6,4 mm) benötigt. Sie werden ohne Muttern direkt in die gedruckten 2,7-mm-Pilotlöcher geschraubt. Vorsichtig über Kreuz anziehen; bei geänderten Modelldicken die Schraubenlänge prüfen.
 
